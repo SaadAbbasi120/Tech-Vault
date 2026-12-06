@@ -1,0 +1,18 @@
+# compiled files and helper files
+out/
+sources.txt
+*.class
+
+# the app creates these while running (sample data is rebuilt automatically)
+data/*
+!data/.gitkeep
+images/*
+!images/.gitkeep
+*.zip
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+build/
+dist/
